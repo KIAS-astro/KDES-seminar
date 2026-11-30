@@ -78,7 +78,7 @@ Then deploy the year's file to the PHP server:
 ./deploy.sh -h              # usage
 ```
 
-This copies each file from `site/` to `root@astro.kias.re.kr:/BACKUP3/www/html/KDES_seminar/`
+This copies each file from `site/` to `astroweb@astro.kias.re.kr:/BACKUP3/www/html/KDES_seminar/`
 via `scp`. Requires SSH key auth to be set up (see the `KEY` variable in `deploy.sh`).
 
 ### 5. Announce to the mailing list
