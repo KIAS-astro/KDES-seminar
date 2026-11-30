@@ -8,7 +8,7 @@ DIR="$(dirname "$0")"
 SITE="${DIR}/site"
 
 HOST="astro.kias.re.kr"
-REMOTE_USER="root"
+REMOTE_USER="astroweb"
 REMOTE_DIR="/BACKUP3/www/html/KDES_seminar"
 # SSH normally auto-tries keys with standard names like ~/.ssh/id_rsa or
 # ~/.ssh/id_ed25519. This key has a custom filename, so we must tell scp
