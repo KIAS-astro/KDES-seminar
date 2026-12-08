@@ -90,3 +90,14 @@ a:visited, span.MsoHyperlinkFollowed
 	color:#77618A;
 	text-decoration:underline;
 	text-underline:single;}
+#intro {
+	width: 815px;
+	margin: 12px auto 0 auto;
+	font-size: 10.5pt;
+	font-family: "Helvetica","Arial","sans-serif";
+	line-height: 1.5;
+	color: #333;
+}
+#intro p {
+	margin: 0 0 8px 0;
+}
