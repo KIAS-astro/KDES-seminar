@@ -52,6 +52,7 @@ deploy_one() {
 case "${1-}" in
     -h|--help) usage; exit 0 ;;
     -a|--all)
+        python3 "${DIR}/build_index.py"
         for f in "$SITE"/*; do
             [ -f "$f" ] && deploy_one "$(basename "$f")"
         done
@@ -62,6 +63,8 @@ if [ $# -lt 1 ]; then
     usage >&2
     exit 1
 fi
+
+python3 "${DIR}/build_index.py"
 
 for arg in "$@"; do
     deploy_one "$arg"

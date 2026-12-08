@@ -11,8 +11,10 @@ following it — it adds one for every `<li><b>...</b>` whose title matches an
 abstract. Running it a second time (or running it after a year file already
 has abstracts) adds another copy of every matching abstract.
 
-Served HTML/CSS/PHP live in `site/`; `add_abstracts.py`, `deploy.sh`, and
-`meetings_raw.txt` stay at the repo root.
+Served files live in `site/`; `build_index.py`, `add_abstracts.py`, `deploy.sh`,
+and `meetings_raw.txt` stay at the repo root. `site/index.html` is generated
+from the year files by `build_index.py`: edit `site/20XX.html`, never
+`index.html`, then rebuild.
 
 When adding a new meeting:
 - Edit `meetings_raw.txt` and the year HTML file (`site/20XX.html`) by hand for
