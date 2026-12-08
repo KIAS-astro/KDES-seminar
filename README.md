@@ -5,9 +5,8 @@
 Files served to the web server live in `site/`; tooling and source stay at the
 repo root.
 
-- `site/index.html` — frameset (menu + content)
-- `site/menu.html` — top navigation bar
-- `site/main.php` — includes all year HTML files; also has the "Expand All Abstracts" button
+- `site/index.html` — redirects to `main.php`
+- `site/main.php` — the page: title, seminar description, year links, "Expand All Abstracts" button, and all year HTML files
 - `site/20XX.html` — one file per year, lists meetings by date with talk titles, speakers, and abstracts
 - `site/style.css` — shared styles including abstract display
 - `meetings_raw.txt` — abstract source (parsed by `add_abstracts.py`, not served)
@@ -73,7 +72,7 @@ Then deploy the year's file to the PHP server:
 
 ```
 ./deploy.sh 2026            # deploys site/2026.html
-./deploy.sh menu.html       # deploys a named file from site/
+./deploy.sh main.php        # deploys a named file from site/
 ./deploy.sh -a              # deploys every file in site/
 ./deploy.sh -h              # usage
 ```
