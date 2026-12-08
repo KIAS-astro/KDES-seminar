@@ -1,7 +1,7 @@
 <html>
 <head>
 <meta http-equiv="content-type" content="text/html; charset=utf-8">
-<link href="style.css" type="text/css" rel="stylesheet">
+<link href="style.css?v=2" type="text/css" rel="stylesheet">
 </head>
 <body>
 <div id="abstract-toggle-bar">
